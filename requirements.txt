@@ -1,0 +1,10 @@
+pandas>=1.5
+matplotlib>=3.5
+seaborn>=0.12
+numpy
+plotly>=5.0
+jupyterlab
+reportlab
+streamlit
+dash
+geopandas
